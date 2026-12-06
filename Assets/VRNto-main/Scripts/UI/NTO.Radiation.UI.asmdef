@@ -1,0 +1,19 @@
+{
+  "name": "NTO.Radiation.UI",
+  "rootNamespace": "NTO.Radiation",
+  "references": [
+    "NTO.Radiation.Core",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

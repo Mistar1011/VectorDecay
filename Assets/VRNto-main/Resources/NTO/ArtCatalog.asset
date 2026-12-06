@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94cb20c7fab77df4a8f4a837fa7ae441, type: 3}
+  m_Name: ArtCatalog
+  m_EditorClassIdentifier: NTO.Radiation.Simulation::NTO.Radiation.ArtCatalog
+  corePrefab: {fileID: 3554007037815312199, guid: fa2bd6072a3ab7c4b93cb5245fb29611, type: 3}
+  dosimeterPrefab: {fileID: 4615884701216550551, guid: 0be74d6e8eb690e4d92aa9e40180b710, type: 3}
+  magnetPrefab: {fileID: 1063333635110639172, guid: 2fa41411a21982c499effff602600a60, type: 3}
+  mirrorPrefab: {fileID: 608339377395098149, guid: 7984e738e5033d1429277cc9d9303011, type: 3}
+  wallPillarPrefab: {fileID: 794257665924382375, guid: c18be71bc76f0cc428543199c7878e5a, type: 3}
+  secondaryCorePrefab: {fileID: 3135621001206986695, guid: 6d1310241c032c54b9a6672c9423b3fe, type: 3}
+  roomBasePrefab: {fileID: 7184379035221440368, guid: d44ff213d51db554aba0728be4ab2ffa, type: 3}
+  hexPillarsPrefab: {fileID: 4010656755369852554, guid: a9f7a6bfca57981499c51550aab72f3b, type: 3}
+  wallPillarMaterial: {fileID: 2100000, guid: 9fc5cbbba7d8cad47b78e41a1c7fc191, type: 2}
+  absorberMaterial: {fileID: 2100000, guid: 3d1804217e6553b448c8fdfdbdc611a2, type: 2}
+  energyFieldMaterial: {fileID: 2100000, guid: 050c296dc6bc2dc4eae1d0e85a3cff2d, type: 2}
+  glassShieldMaterial: {fileID: 2100000, guid: 72443441bfadac54e8b2b7fd94f1410b, type: 2}
+  mirrorMaterial: {fileID: 2100000, guid: d8de203c82510df49b4a27f20c0c9bef, type: 2}
+  magnetMaterial: {fileID: 2100000, guid: b3a6d0f25778267409822bb3c475a9b0, type: 2}
+  dosimeterGlowMaterial: {fileID: 2100000, guid: d4fa91009e9c1464197f68d5834354fd, type: 2}
